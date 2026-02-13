@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>¿Quieres ser mi San Valentín?</title>
+<style>
+body{
+  text-align:center;
+  font-family: Arial;
+  background: linear-gradient(to right, #ff758c, #ff7eb3);
+  color:white;
+  padding-top:100px;
+}
+
+button{
+  padding:15px 30px;
+  font-size:20px;
+  margin:10px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+}
+
+#yes{
+  background-color:#00ff88;
+}
+
+#no{
+  background-color:#ff4444;
+}
+</style>
+</head>
+<body>
+
+<h1>Valeria 💕</h1>
+<h2>¿Quieres ser mi San Valentín? 💘</h2>
+
+<button id="yes" onclick="yes()">Sí 💖</button>
+<button id="no" onmouseover="moveButton()">No 😢</button>
+
+<script>
+function yes(){
+  document.body.innerHTML="<h1>Sabía que dirías que sí 😍💍</h1>";
+}
+
+function moveButton(){
+  let button = document.getElementById("no");
+  button.style.position="absolute";
+  button.style.left=Math.random()*300+"px";
+  button.style.top=Math.random()*300+"px";
+}
+</script>
+
+</body>
+</html>
